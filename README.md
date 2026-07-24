@@ -17,6 +17,17 @@
 - 登录后自动运行
 - 2 GB 原图缓存上限与自动清理
 
+## 下载与首次启动
+
+请从 [GitHub Releases](https://github.com/SunKeXu01/LuodongWallpaper/releases) 下载最新版本，解压后将 `LuodongWallpaper.app` 移动到“应用程序”文件夹。
+
+当前发布版本尚未经过 Apple 公证，首次启动时可能会被 Gatekeeper 拦截。请按以下步骤打开：
+
+1. 在“Apple 无法验证 LuodongWallpaper”的提示中点击“完成”。
+2. 打开“系统设置” →“隐私与安全性”。
+3. 滚动到“安全性”，找到 LuodongWallpaper。
+4. 点击“仍要打开”，输入密码并确认。
+
 ## 开发环境
 
 - macOS 13 或更高版本
