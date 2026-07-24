@@ -1,4 +1,4 @@
-# LuodongWallpaper
+# 泺栋壁纸
 
 一款面向 macOS 的原生静态壁纸应用。当前 MVP 支持 Wallhaven 与拾光壁纸接口，默认只展示 SFW 内容。
 
